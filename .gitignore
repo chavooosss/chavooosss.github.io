@@ -1,0 +1,15 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# bağımlılık / çıktı klasörleri (ileride eklenirse)
+node_modules/
+__pycache__/
+venv/
+.venv/
+target/
+dist/
+build/
+*.log
